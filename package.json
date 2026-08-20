@@ -1,0 +1,39 @@
+{
+  "author": {
+    "email": "megathrone3333@gmail.com",
+    "name": "Andrii Taranenko"
+  },
+  "dependencies": {
+    "@vanilla-extract/css": "^1.21.2",
+    "@vanilla-extract/css-utils": "^0.1.6",
+    "@vanilla-extract/recipes": "^0.5.7",
+    "fast-equals": "^6.0.2",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-draggable": "^4.7.1",
+    "zustand": "^5.0.15"
+  },
+  "description": "Locations multi-level cross&drag&drop tree",
+  "devDependencies": {
+    "@rsbuild/core": "^2.1.13",
+    "@rsbuild/plugin-react": "^2.1.0",
+    "@rsbuild/plugin-type-check": "^1.6.0",
+    "@types/node": "^26.2.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vanilla-extract/webpack-plugin": "^2.3.27",
+    "oxfmt": "^0.64.0",
+    "oxlint": "^1.79.0",
+    "typescript": "^7.0.2"
+  },
+  "name": "locations-tree",
+  "private": true,
+  "scripts": {
+    "dev": "rsbuild dev",
+    "build": "rsbuild build",
+    "lint": "oxlint",
+    "preview": "rsbuild preview"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
