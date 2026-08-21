@@ -5,6 +5,7 @@ import { defineConfig, type Rspack } from "@rsbuild/core";
 import { pluginReact } from "@rsbuild/plugin-react";
 import { pluginTypeCheck } from "@rsbuild/plugin-type-check";
 import { VanillaExtractPlugin } from "@vanilla-extract/webpack-plugin";
+import { linterPlugin } from "rsbuild-plugin-oxlint";
 
 const sprite = readFileSync(resolve(import.meta.dirname, "public/sprite.svg"), "utf-8");
 
@@ -13,15 +14,15 @@ const config = defineConfig(({ envMode }) => {
 
   return {
     dev: {
+      cliShortcuts: {
+        help: false,
+      },
+
       client: {
         overlay: {
           errors: true,
           runtime: true,
         },
-      },
-
-      cliShortcuts: {
-        help: false,
       },
 
       progressBar: true,
@@ -43,6 +44,11 @@ const config = defineConfig(({ envMode }) => {
         reactCompiler: true,
       }),
       pluginTypeCheck(),
+      linterPlugin({
+        configFile: "oxlint.config.ts",
+        failOnError: true,
+        oxlintPath: "node_modules/.bin/oxlint",
+      }),
     ],
 
     resolve: {

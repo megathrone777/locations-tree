@@ -1,5 +1,5 @@
 declare global {
-  type TIconId = "building" | "drag";
+  type TIconId = "building" | "close" | "drag" | "search";
 }
 
 export {};

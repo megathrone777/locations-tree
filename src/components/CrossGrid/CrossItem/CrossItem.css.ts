@@ -15,18 +15,18 @@ export const crossItemClass = recipe(({ transitionTimingFunction }) => ({
       },
     },
 
+    isAnimating: {
+      true: {
+        transition: `transform 200ms ${transitionTimingFunction}`,
+        zIndex: 3,
+      },
+    },
+
     isDragging: {
       true: {
         cursor: "grabbing",
         opacity: 0.8,
         transition: "none",
-        zIndex: 3,
-      },
-    },
-
-    isAnimating: {
-      true: {
-        transition: `transform 200ms ${transitionTimingFunction}`,
         zIndex: 3,
       },
     },

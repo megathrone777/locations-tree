@@ -7,29 +7,28 @@ export const wrapperClass = recipe(({ colors, devices, fonts }) => ({
     fontWeight: fonts.medium,
   },
 
-  variants: {
-    size: {
-      small: { height: 32 },
-      medium: { height: 36 },
-
-      large: {
-        height: 42,
-
-        "@media": {
-          [devices.mobile]: { height: 36 },
-        },
-      },
-    },
-
-    template: {
-      primary: { background: colors.cyan, color: colors.white },
-      secondary: { background: colors.gray, color: colors.black },
-    },
-  },
-
   defaultVariants: {
     size: "medium",
     template: "primary",
+  },
+
+  variants: {
+    size: {
+      large: {
+        "@media": {
+          [devices.mobile]: { height: 36 },
+        },
+
+        height: 42,
+      },
+      medium: { height: 36 },
+      small: { height: 32 },
+    },
+
+    template: {
+      primary: { background: colors.cyan, color: "white" },
+      secondary: { background: colors.gray, color: colors.black },
+    },
   },
 }));
 

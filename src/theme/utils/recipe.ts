@@ -9,10 +9,7 @@ import {
   type ThemeVars,
 } from "@/theme";
 
-const recipe: Recipe = ((
-  options: unknown,
-  debugId?: string
-): RuntimeFn<RecipeVariantGroups> => {
+const recipe: Recipe = ((options: unknown, debugId?: string): RuntimeFn<RecipeVariantGroups> => {
   const vars = { devices, ...themeVars };
   const resolvedOptions = (
     typeof options === "function"

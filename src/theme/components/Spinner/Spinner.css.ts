@@ -2,7 +2,7 @@ import { recipe, type RecipeVariants } from "@/theme";
 
 export const wrapperClass = recipe(({ animations, colors }) => ({
   base: {
-    animationDuration: ".5s",
+    animationDuration: "500ms",
     animationIterationCount: "infinite",
     animationName: animations.spin,
     animationTimingFunction: "linear",
@@ -16,6 +16,10 @@ export const wrapperClass = recipe(({ animations, colors }) => ({
     top: "50%",
   },
 
+  defaultVariants: {
+    size: "normal",
+  },
+
   variants: {
     size: {
       normal: {
@@ -25,15 +29,11 @@ export const wrapperClass = recipe(({ animations, colors }) => ({
       },
 
       small: {
-        borderWidth: 6,
-        height: 25,
-        width: 25,
+        borderWidth: 4,
+        height: 22,
+        width: 22,
       },
     },
-  },
-
-  defaultVariants: {
-    size: "normal",
   },
 }));
 

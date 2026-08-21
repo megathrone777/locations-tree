@@ -40,12 +40,13 @@ globalStyle("html", {
 });
 
 globalStyle("body", ({ colors }) => ({
-  color: colors.black,
   MozOsxFontSmoothing: "grayscale",
   WebkitFontSmoothing: "antialiased",
+  color: colors.black,
 }));
 
 globalStyle("#root", {
   isolation: "isolate",
   minWidth: 340,
+  padding: 24,
 });
